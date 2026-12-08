@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://saidsamedkarabulut.github.io/sitemap.xml
